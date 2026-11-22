@@ -1,0 +1,2 @@
+def normalize_title(title: str) -> str:
+    return title.strip().lower()
